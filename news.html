@@ -3,177 +3,568 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>公司新闻 - 常安物业</title>
-    <!-- 引入你的样式文件 -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!--网页图标（Favicon） -->
-    <link rel="icon" type="image/png" href="images/logo.png">
+    <script>document.documentElement.classList.add('js')</script>
+    <title>公司动态 - 常安（湖北）物业</title>
+    <meta name="description" content="常安（湖北）物业最新资讯、项目动态与员工服务记录。小区里发生的事，都记在这里。">
+    <link rel="icon" type="image/png" href="images/logo/logo.png">
+    <link rel="stylesheet" href="style.css?v=4.0">
 </head>
-<body>
+<body id="top" data-page="news">
+<a class="skip-link" href="#main">跳到主要内容</a>
 
-    <!-- ================= 1. 顶部导航栏 ================= -->
-    <!-- 使用 nav 标签，代表这是导航区域 -->
-    <nav class="navbar">
+<!-- ==================== 主导航（全站统一） ==================== -->
+<nav class="site-nav site-nav--inner" aria-label="主导航"><div class="site-nav-inner">
+<a class="nav-brand" href="index.html"><img src="images/logo/logo.png" alt="常安（湖北）物业" width="40" height="40"><span>常安（湖北）物业</span></a>
+<button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav-drawer">☰</button>
+<ul class="nav-links">
+<li><a class="nav-link" href="index.html">首页</a></li>
+<li><a class="nav-link" href="about.html">关于常安</a></li>
+<li><a class="nav-link" href="projects.html">标杆项目</a></li>
+<li><a class="nav-link" href="trust.html">信托公开</a></li>
+<li><a class="nav-link is-active" href="news.html" aria-current="page">公司动态</a></li>
+<li><a class="nav-link nav-cta" href="contact.html">联系我们</a></li>
+</ul></div></nav>
+<div class="nav-drawer" id="nav-drawer" hidden><button class="nav-drawer-close" type="button" aria-label="关闭导航菜单">✕</button>
+<ul class="nav-links nav-drawer-links">
+<li><a class="nav-link" href="index.html">首页</a></li>
+<li><a class="nav-link" href="about.html">关于常安</a></li>
+<li><a class="nav-link" href="projects.html">标杆项目</a></li>
+<li><a class="nav-link" href="trust.html">信托公开</a></li>
+<li><a class="nav-link is-active" href="news.html" aria-current="page">公司动态</a></li>
+<li><a class="nav-link nav-cta" href="contact.html">联系我们</a></li>
+</ul></div>
 
-<!-- 导航栏左侧的 Logo -->
-<div class="logo">
-    <!-- src 路径，alt 图片加载失败时的文字 -->
-    <img src="images/logo/logo.png" alt="常安（湖北）物业">
-    <span>常安（湖北）物业</span>
-</div>
-        <!-- 右侧：导航链接列表 -->
-        <ul class="nav-links">
-            <li><a href="index.html">首页</a></li>
-            <li><a href="#about">公司动态</a></li>
-                       <li class="dropdown">
-                <a href="#services">服务项目 ▾</a>
-                <ul class="dropdown-content">
-                    <li><a href="#services">安保服务</a></li>
-                    <li><a href="#services">保洁绿化</a></li>
-                    <li><a href="#services">工程维修</a></li>
-                </ul>
-            </li>
-            <li><a href="#contact">联系我们</a></li>
-        </ul>
-    </nav>
+<main id="main" tabindex="-1">
 
-    <!-- ================= 2. 首屏欢迎区 ================= -->
-       <!-- 新闻列表页专属紧凑标题 -->
-    <header class="page-header">
-        <h1>公司动态</h1>
-        <p>了解常安（湖北）物业的最新资讯</p>
-    </header>
-
-   
-
-<!-- ================= 公司历史时间树 ================= -->
-<section class="section history">
-    <h2>发展历程</h2>
-    <div class="timeline">
-        <!-- 时间节点 1 -->
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-date">2014年</div>
-            <div class="timeline-content">
-                <p>白手起家，接手第一个无人愿管的老旧小区，艰难起步。</p>
-            </div>
-        </div>
-        <!-- 时间节点 2 -->
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-date">2020年</div>
-            <div class="timeline-content">
-                <p>稳步发展，进驻中森华国际城，建立专业服务团队。</p>
-            </div>
-        </div>
-        <!-- 时间节点 3 -->
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-date">2026年</div>
-            <div class="timeline-content">
-                <p>成立企划宣传部，启动数字化建设，打造常安品牌。</p>
-            </div>
-        </div>
+<section class="hero hero--inner hero--news" aria-labelledby="news-hero-title">
+    <img class="hero-bg" src="images/banner/hero-bg.jpg" alt="" aria-hidden="true">
+    <div class="hero-inner">
+        <p class="eyebrow">公司动态</p>
+        <h1 id="news-hero-title">小区里发生的事，都记在这里</h1>
+        <p class="hero-lead">扎根武汉，从项目现场到社区日常，70+ 在管小区里发生的事，第一时间在这里与你见面。</p>
+        <p class="hero-actions">
+            <a class="btn btn-primary" href="#news">看看最新动态 ↓</a>
+            <a class="btn btn-ghost" href="trust.html#intro">为什么敢公开账本 →</a>
+        </p>
     </div>
 </section>
 
-    <!-- ================= 4. 核心服务区（Flexbox核心应用） ================= -->
-    <section class="section news-list">
-    <h2>公司动态</h2>
-    
-    <!-- 网格卡片容器 -->
-    <div class="news-grid">
-        
-        <!-- 第一张新闻卡片 -->
-        <div class="news-card">
-            <!-- 图片部分：后期可以换成真正的活动照片 -->
-            <div class="news-img" style="background-image: url('images/news/news1.png');"></div>
-            <div class="news-info">
-                <!-- 标签和日期 -->
-                <span class="tag">公司快讯</span> <span class="date">2026-10-12</span>
-               <h3><a href="news-detail.html">常安（湖北）物业官网前端框架正式搭建完成</a></h3>
-                <p>从零开始，由基层员工自主开发，标志着公司品牌宣传迈入数字化新台阶……</p>
-            </div>
-        </div>
+<!-- ==================== 动态列表与分类筛选 ==================== -->
+<section class="section" id="news" aria-labelledby="news-title">
+    <h2 id="news-title">最新动态</h2>
 
-        <!-- 第二张新闻卡片 -->
-        <div class="news-card">
-            <div class="news-img" style="background-image: url('images/news/news2.jpg');"></div>
-            <div class="news-info">
-                <span class="tag">项目动态</span> <span class="date">2026-9-18</span>
-                <h3>中森华国际城项目开展国庆节后安全大检查</h3>
-                <p>工程部与保安队联合行动，排查道闸、消防等设施……</p>
-            </div>
-        </div>
-        
-        <!-- 第三张新闻卡片（自己复制扩展） -->
-        <div class="news-card">
-            <div class="news-img" style="background-image: url('images/news/news3.jpg');"></div>
-            <div class="news-info">
-                <span class="tag">培训学习</span> <span class="date">2026-10-08</span>
+    <div class="tag-filter" role="group" aria-label="按分类筛选动态">
+        <a class="tag-btn is-active" href="news.html?tag=all" data-tag="all" aria-current="true">全部</a>
+        <a class="tag-btn" href="news.html?tag=company" data-tag="company">公司快讯</a>
+        <a class="tag-btn" href="news.html?tag=project" data-tag="project">项目动态</a>
+        <a class="tag-btn" href="news.html?tag=training" data-tag="training">培训学习</a>
+        <a class="tag-btn" href="news.html?tag=notice" data-tag="notice">通知公告</a>
+    </div>
+
+    <p class="news-count" id="news-count" aria-live="polite">共 9 条动态 · 第 1/2 页</p>
+
+    <div class="news-list news-list--grid" id="news-list">
+
+        <a class="news-card--row news-card--row--text" href="news-detail.html?id=7" data-tags="project">
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-11-05">2026-11-05</time><span class="tag">项目动态</span></span>
+                <h3>中森华国际城开展冬季消防安全演练</h3>
+                <p>中森华国际城工程部与秩序维护队联合组织消防演练，检验消防设施状态与应急处置流程。演练后梳理现场问题并跟进整改，把冬季安全责任落到日常。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=1" data-tags="company">
+            <span class="news-thumb"><img src="images/news/news1.jpg" alt="常安官网前端框架搭建" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-10-12">2026-10-12</time><span class="tag">公司快讯</span></span>
+                <h3>常安（湖北）物业官网前端框架正式搭建完成</h3>
+                <p>从零开始，由基层员工自主开发，官网前端框架正式搭建完成，标志着公司品牌宣传迈入数字化新台阶。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=3" data-tags="training">
+            <span class="news-thumb"><img src="images/news/news3.jpg" alt="王坤组织电工技能培训" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-10-08">2026-10-08</time><span class="tag">培训学习</span></span>
                 <h3>王坤组织工程部开展电工技能培训</h3>
-                <p>此次培训针对基层员工，旨在提升电路维护与故障排查能力……</p>
-            </div>
-        </div>
-  
-        <!-- 第四张新闻卡片（自己复制扩展） -->
-      <div class="news-card">
-    <div class="news-img" style="background-image: url('images/news/news4.jpg');"></div>
-    <div class="news-info">
-        <span class="tag">贴心服务</span> <span class="date">2026-7-30</span>
-        <h3><a href="#">客服小茉主动上门，协助排查业主水表问题</a></h3>
-        <p>急业主之所急，客服小茉上门查看水表及水管状况，细心记录问题并联动工程部处理，让服务更有温度......</p>
-    </div>
-</div>
-          
-        <!-- 第五张新闻卡片（自己复制扩展） -->
-       <div class="news-card">
-    <div class="news-img" style="background-image: url('images/news/news5.jpg');"></div>
-    <div class="news-info">
-        <span class="tag">暖心活动</span> <span class="date">2026-8-14</span>
-        <h3><a href="#">机动组蔡涛开展便民服务日，上门为业主清洗空调</a></h3>
-        <p>在小区入场之际，机动组特别组织“暖心便民服务日”活动，走进业主家中免费清洗空调，送去清新与健康......</p>
-    </div>
-</div>
-          
-        <!-- 第六张新闻卡片（自己复制扩展） -->
-      <div class="news-card">
-    <div class="news-img" style="background-image: url('images/news/news6.jpg');"></div>
-    <div class="news-info">
-        <span class="tag">工程动态</span> <span class="date">2026-8-25</span>
-        <h3><a href="news-detail.html">严把水质关，机动组全力清洗楼栋生活水箱</a></h3>
-        <p>为保障小区二次供水安全，机动组对楼栋水箱进行了全方位的深度清洗与消杀，筑牢业主用水安全防线......</p>
-    </div>
-</div>
-</div>
-    </section>
+                <p>秩序主管王坤结合现场案例讲解电路维护要点，帮助基层员工提升故障排查与应急处置能力。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
 
-  <!-- ================= 5. 底部信息（页脚） ================= -->
-     <!-- ================= 底部小程序区（转化钩子） ================= -->
-<!-- ================= 底部信息（页脚）合并版 ================= -->
-<footer id="contact" class="footer">
-    
-    <!-- 1. 小程序合并区：左文字，右二维码 -->
-    <div class="footer-top">
-        <div class="footer-mini-info">
-            <h3>家有物业，一键直达</h3>
-            <p>小区信息公开、物业缴费、报修投诉，请微信搜索小程序：<strong>【家有物业】</strong></p>
-            <p>扫描右侧小程序码，体验便捷高效的线上服务。</p>
-        </div>
-        <div class="footer-mini-img">
-            <!-- 这里放你的小程序码图片 -->
-            <img src="images/mini-program/qrcode.jpg" alt="家有物业小程序码">
-        </div>
+        <a class="news-card--row news-card--row--text" href="news-detail.html?id=8" data-tags="company">
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-09-30">2026-09-30</time><span class="tag">公司快讯</span></span>
+                <h3>9 月月度账本完成公示，凭证可逐笔查阅</h3>
+                <p>9 月月度账本已完成公示，收支明细与逐笔流水同步向业主开放。业主可通过【家有物业】小程序查阅凭证，物业费花在哪里一目了然。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=2" data-tags="project">
+            <span class="news-thumb"><img src="images/news/news2.jpg" alt="中森华国际城节后安全大检查" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-09-18">2026-09-18</time><span class="tag">项目动态</span></span>
+                <h3>中森华国际城项目开展国庆节后安全大检查</h3>
+                <p>工程部与保安队联合行动，对道闸、消防设施与公共区域进行集中排查，把节后安全隐患消除在萌芽状态。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=6" data-tags="notice">
+            <span class="news-thumb"><img src="images/news/news6.jpg" alt="清洗楼栋生活水箱" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-08-25">2026-08-25</time><span class="tag">通知公告</span></span>
+                <h3>严把水质关，机动组全力清洗楼栋生活水箱</h3>
+                <p>为保障二次供水安全，机动组对楼栋生活水箱进行深度清洗与消杀，清洗完成后将另行公示具体时间与安排。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=5" data-tags="project">
+            <span class="news-thumb"><img src="images/news/news5.jpg" alt="便民服务日上门清洗空调" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-08-14">2026-08-14</time><span class="tag">项目动态</span></span>
+                <h3>机动组蔡涛开展便民服务日，上门为业主清洗空调</h3>
+                <p>暖心便民服务日走进业主家中，蔡涛与同事免费清洗空调，把细致服务送到家门口。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row" href="news-detail.html?id=4" data-tags="project">
+            <span class="news-thumb"><img src="images/news/news4.jpg" alt="客服小茉上门排查水表" loading="lazy" width="240" height="150"></span>
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-07-30">2026-07-30</time><span class="tag">项目动态</span></span>
+                <h3>客服小茉主动上门，协助排查业主水表问题</h3>
+                <p>急业主之所急，客服管家小茉上门查看水表及水管状况，细心记录问题并联动工程部处理，让服务更有温度。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+        <a class="news-card--row news-card--row--text" href="news-detail.html?id=9" data-tags="project">
+            <span class="news-card-body">
+                <span class="news-card-meta"><time datetime="2026-06-18">2026-06-18</time><span class="tag">项目动态</span></span>
+                <h3>颐翠苑二期集中检修楼道照明</h3>
+                <p>颐翠苑二期工程班组对楼道照明开展集中检修，逐层排查灯具与线路状况。发现的问题及时登记、更换，让业主夜间出行更安心。</p>
+                <span class="news-more" aria-hidden="true">阅读全文 →</span>
+            </span>
+        </a>
+
+    </div>
+    <nav class="pagination" id="news-pagination" aria-label="公司动态分页" hidden></nav>
+</section>
+
+<!-- ==================== 发展历程 ==================== -->
+<section class="section history" id="history" aria-labelledby="history-title">
+  <div class="section-head">
+    <p class="eyebrow">发展历程</p>
+    <h2 id="history-title">从武汉的一个小区，走到今天</h2>
+    <p class="section-sub">十多年，一步一步走到业主看得见的今天</p>
+  </div>
+  <div class="tl-h" data-tl-h>
+    <button class="tl-h__nav tl-h__nav--prev" type="button" aria-label="查看更早的年份" aria-controls="tl-track-h" disabled>‹</button>
+
+    <div class="tl-h__viewport" id="tl-track-h" tabindex="0" role="group"
+         aria-label="常安物业发展历程时间轴，可左右滚动查看" aria-describedby="tl-hint">
+      <ol class="timeline timeline--horizontal" role="list" aria-label="常安物业发展历程（2014—2026）">
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2014">2014</time><h3>常安物业成立</h3><p>从武汉的一个小区起步，把秩序、保洁、工程、客服做到业主家门口。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2016">2016</time><h3>扎根本土</h3><p>首批自管小区陆续落地，建立门岗值守与报修响应的基础服务标准。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2018">2018</time><h3>团队成型</h3><p>进驻中森华国际城，组建自有秩序、客服、工程班组，服务有了自己的队伍。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2020">2020</time><h3>业务里程碑</h3><p>在管项目稳步增长，形成住宅与商业服务并行的业务结构。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2022">2022</time><h3>团队壮大</h3><p>一线伙伴持续扩充，建立培训与巡检制度，服务走向标准化。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2024">2024</time><h3>数字化起步</h3><p>成立企划宣传部，官网与线上服务入口陆续上线，品牌宣传有了新阵地。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item" role="listitem" tabindex="-1"><div class="tl-card"><time datetime="2025">2025</time><h3>信托制试点</h3><p>月度账本向业主公开，逐笔流水与凭证可查，让每一笔物业费都看得见。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+        <li class="timeline-item is-current" role="listitem" tabindex="-1"><span class="tl-badge">当下</span><div class="tl-card"><time datetime="2026">2026</time><h3>信托制全面推广</h3><p>预算由业主大会共定，收支在【家有物业】小程序随时查阅。</p></div><span class="tl-dot" aria-hidden="true"></span></li>
+      </ol>
     </div>
 
-       <!-- 2. 传统联系方式与版权 -->
-    <div class="footer-bottom">
-        <p>服务热线：15377644720</p>
-        <p>办公地址：湖北省武汉市汉阳区鹦鹉街道鹦鹉大道154号颐翠苑二期1栋108</p>
-        <p>联系邮箱：493984987@qq.com</p>
-        <p class="copyright">© 2026 常安（湖北）物业 版权所有</p>
-    </div>
-</footer>
+    <button class="tl-h__nav tl-h__nav--next" type="button" aria-label="查看更晚的年份" aria-controls="tl-track-h">›</button>
+  </div>
+  <p class="tl-hint" id="tl-hint">← 左右滑动查看发展历程 →</p>
+  <p class="sr-only" id="tl-live" aria-live="polite"></p>
+</section>
+
+<!-- ==================== 底部 CTA ==================== -->
+<section class="section cta-section" aria-labelledby="news-cta-title">
+    <h2 id="news-cta-title">想知道物业费花在哪里？</h2>
+    <p>信托制物业，让每一笔物业费都看得见。</p>
+    <p><a class="btn btn-primary" href="trust.html#intro">了解信托制物业 →</a></p>
+</section>
+
+</main>
+
+<!-- ==================== 页脚（全站统一） ==================== -->
+<footer class="footer site-footer"><div class="site-footer-main">
+<div class="footer-col footer-brand"><img src="images/logo/logo.png" alt="常安（湖北）物业" width="40" height="40"><p>信托制物业，让每一笔物业费都看得见</p><p>热线 <a href="tel:15377644720">15377644720</a></p><p>地址 湖北省武汉市汉阳区鹦鹉街道鹦鹉大道154号颐翠苑二期1栋108</p><p><a href="mailto:493984987@qq.com">493984987@qq.com</a></p></div>
+<div class="footer-col"><h2>快速导航</h2><a href="index.html">首页</a><a href="about.html">关于常安</a><a href="projects.html">标杆项目</a><a href="trust.html">信托公开</a><a href="news.html">公司动态</a><a href="contact.html">联系我们</a></div>
+<div class="footer-col"><h2>业主关注</h2><a href="trust.html#intro">什么是信托制</a><a href="trust.html#faq">常见问题</a><a href="projects.html#projects">标杆项目</a><a href="projects.html#gallery">服务实景</a></div>
+<div class="footer-col"><h2>找我们</h2><a href="images/mini-program/qrcode.jpg" class="qr-trigger"><img src="images/mini-program/qrcode.jpg" alt="家有物业小程序码，可用微信扫一扫" width="120" height="112"></a><p>微信小程序：家有物业 · 扫码查账</p><a href="mailto:493984987@qq.com?subject=官网反馈">反馈建议</a><a class="to-top" href="#top">回到顶部 ↑</a></div>
+</div><div class="footer-bottom"><p>© 2026 常安（湖北）物业服务有限公司</p></div></footer>
+
+<dialog class="lightbox" aria-label="图片预览"><button class="lightbox-close" type="button" aria-label="关闭图片预览">✕</button><img class="lightbox-img" src="images/mini-program/qrcode.jpg" alt="放大后的图片预览"></dialog>
+
+<script>
+(function () {
+    'use strict';
+    /* ---------- 抽屉导航（全站统一契约） ---------- */
+    (function () {
+        'use strict';
+        var toggle = document.querySelector('.nav-toggle');
+        var drawer = document.getElementById('nav-drawer');
+        if (!toggle || !drawer) { return; }
+
+        var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        var desktop = window.matchMedia('(min-width: 900px)');
+        var lastFocus = null, settled = false, rafId = null, downPoint = null;
+
+        function focusables() {
+            return Array.prototype.slice.call(drawer.querySelectorAll('a[href], button:not([disabled])'));
+        }
+        function setDrawer(open) {
+            if (open) {
+                if (!drawer.hidden) { return; }
+                lastFocus = document.activeElement;
+                drawer.hidden = false;
+                drawer.style.display = '';
+                document.body.classList.add('is-open');
+                toggle.setAttribute('aria-expanded', 'true');
+                toggle.setAttribute('aria-label', '关闭导航菜单');
+                if (reduce) { drawer.classList.add('is-open'); }
+                else {
+                    if (rafId) { cancelAnimationFrame(rafId); }
+                    rafId = requestAnimationFrame(function () { drawer.classList.add('is-open'); });
+                }
+                var cb = drawer.querySelector('.nav-drawer-close');
+                if (cb) { cb.focus(); } else { var f = focusables()[0]; if (f) { f.focus(); } }
+            } else {
+                if (drawer.hidden) { return; }
+                drawer.classList.remove('is-open');
+                document.body.classList.remove('is-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', '打开导航菜单');
+                settled = false;
+                var finish = function () {
+                    if (settled) { return; }
+                    settled = true;
+                    drawer.removeEventListener('transitionend', onEnd);
+                    drawer.hidden = true;
+                    drawer.style.display = 'none';
+                    if (lastFocus && typeof lastFocus.focus === 'function') { lastFocus.focus(); }
+                    lastFocus = null;
+                };
+                var onEnd = function (e) {
+                    if (e.target === drawer && e.propertyName === 'transform') { finish(); }
+                };
+                if (reduce) { finish(); }
+                else {
+                    drawer.addEventListener('transitionend', onEnd);
+                    window.setTimeout(finish, 360);
+                }
+            }
+        }
+        toggle.addEventListener('click', function () { setDrawer(drawer.hidden); });
+        var closeBtn = drawer.querySelector('.nav-drawer-close');
+        if (closeBtn) { closeBtn.addEventListener('click', function () { setDrawer(false); }); }
+        drawer.addEventListener('click', function (e) {
+            if (e.target && e.target.nodeType === 1 && e.target.closest('a[href]')) { setDrawer(false); }
+        });
+        document.addEventListener('pointerdown', function (e) {
+            if (drawer.hidden || !e.target || e.target.nodeType !== 1) { downPoint = null; return; }
+            downPoint = { x: e.clientX, y: e.clientY, inside: !!e.target.closest('.nav-drawer, .nav-toggle') };
+        });
+        document.addEventListener('pointerup', function (e) {
+            if (drawer.hidden || !downPoint || downPoint.inside || !e.target || e.target.nodeType !== 1) {
+                downPoint = null; return;
+            }
+            var dx = Math.abs(e.clientX - downPoint.x), dy = Math.abs(e.clientY - downPoint.y);
+            if (dx < 12 && dy < 12 &&
+                (e.target === document.body || e.target === document.documentElement || e.target.closest('[data-nav-close]'))) {
+                setDrawer(false);
+            }
+            downPoint = null;
+        });
+        document.addEventListener('keydown', function (e) {
+            if (drawer.hidden) { return; }
+            if (e.key === 'Escape') { setDrawer(false); return; }
+            if (e.key !== 'Tab') { return; }
+            var list = focusables();
+            if (!list.length) { return; }
+            var first = list[0], last = list[list.length - 1], active = document.activeElement;
+            if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+            else if (list.indexOf(active) === -1) { e.preventDefault(); first.focus(); }
+        });
+        function onBreakpoint(e) { if (e.matches && !drawer.hidden) { setDrawer(false); } }
+        if (desktop.addEventListener) { desktop.addEventListener('change', onBreakpoint); }
+        else if (desktop.addListener) { desktop.addListener(onBreakpoint); }
+    })();
+
+    /* ---------- 二维码放大 ---------- */
+    var lightbox = document.querySelector('dialog.lightbox');
+    var lightboxImg = lightbox && lightbox.querySelector('.lightbox-img');
+    var qrTrigger = null;
+    if (lightbox && lightboxImg) {
+        var closeLightbox = function () {
+            if (typeof lightbox.close === 'function' && lightbox.open) { lightbox.close(); }
+            else { lightbox.removeAttribute('open'); }
+        };
+        document.addEventListener('click', function (e) {
+            if (!e.target || e.target.nodeType !== 1 || !e.target.closest) { return; }
+            var trigger = e.target.closest('.qr-trigger');
+            if (!trigger) { return; }
+            e.preventDefault();
+            qrTrigger = trigger;
+            var img = trigger.querySelector('img');
+            lightboxImg.src = trigger.getAttribute('href') || (img && img.src) || '';
+            lightboxImg.alt = (img && img.alt) || '放大后的小程序码';
+            if (typeof lightbox.showModal === 'function') { lightbox.showModal(); }
+            else { lightbox.setAttribute('open', ''); }
+            var closeBtn = lightbox.querySelector('.lightbox-close');
+            if (closeBtn) { closeBtn.focus(); }
+        });
+        var lbClose = lightbox.querySelector('.lightbox-close');
+        if (lbClose) { lbClose.addEventListener('click', closeLightbox); }
+        lightbox.addEventListener('click', function (e) { if (e.target === lightbox) { closeLightbox(); } });
+        lightbox.addEventListener('close', function () {
+            if (qrTrigger && typeof qrTrigger.focus === 'function') { qrTrigger.focus(); }
+            qrTrigger = null;
+        });
+    }
+
+    /* ---------- 动态分类筛选 + 分页（每页 7 条） ---------- */
+    (function () {
+        'use strict';
+        var list = document.getElementById('news-list');
+        var count = document.getElementById('news-count');
+        var filter = document.querySelector('.tag-filter');
+        var pager = document.getElementById('news-pagination');
+        if (!list || !filter || !pager) { return; }
+
+        var cards = Array.prototype.slice.call(list.querySelectorAll('.news-card--row'));
+        var chips = Array.prototype.slice.call(filter.querySelectorAll('.tag-btn'));
+        var allowed = ['all', 'company', 'project', 'training', 'notice'];
+        var PAGE_SIZE = 7;
+
+        function readTag() {
+            var t = new URLSearchParams(window.location.search).get('tag');
+            return allowed.indexOf(t) > -1 ? t : 'all';
+        }
+        function readPage() {
+            var p = parseInt(new URLSearchParams(window.location.search).get('page'), 10);
+            return isNaN(p) || p < 1 ? 1 : p;
+        }
+        function writeUrl(tag, page, push) {
+            try {
+                var u = new URL(window.location.href);
+                u.searchParams.set('tag', tag);
+                u.searchParams.set('page', String(page));
+                if (push) { history.pushState(null, '', u.pathname + u.search + u.hash); }
+                else { history.replaceState(null, '', u.pathname + u.search + u.hash); }
+            } catch (err) { /* file:// 下静默降级 */ }
+        }
+        function render(push, state) {
+            var s = state || { tag: readTag(), page: readPage() };
+            var tag = allowed.indexOf(s.tag) > -1 ? s.tag : 'all';
+            var pool = cards.filter(function (c) {
+                return tag === 'all' || (c.getAttribute('data-tags') || '').split('|').indexOf(tag) > -1;
+            });
+            var total = pool.length;
+            var pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE));
+            var page = Math.min(s.page, pageCount);
+            if (page < 1) { page = 1; }
+
+            cards.forEach(function (c) {
+                var idx = pool.indexOf(c);
+                var on = idx > -1 && idx >= (page - 1) * PAGE_SIZE && idx < page * PAGE_SIZE;
+                c.hidden = !on;
+                c.style.display = on ? '' : 'none';
+            });
+            chips.forEach(function (chip) {
+                var on = chip.getAttribute('data-tag') === tag;
+                chip.classList.toggle('is-active', on);
+                if (on) { chip.setAttribute('aria-current', 'true'); }
+                else { chip.removeAttribute('aria-current'); }
+                chip.setAttribute('href', 'news.html?tag=' + chip.getAttribute('data-tag') + '&page=1');
+            });
+            if (count) {
+                count.textContent = total === 0
+                    ? '共 0 条动态，试试其他分类'
+                    : '共 ' + total + ' 条动态 · 第 ' + page + '/' + pageCount + ' 页';
+            }
+            pager.textContent = '';
+            if (pageCount <= 1) { pager.hidden = true; }
+            else {
+                pager.hidden = false;
+                function makeLink(href, text, num, disabled, current, dataPage) {
+                    var el;
+                    if (disabled) {
+                        el = document.createElement('span');
+                        el.className = 'page-link is-disabled';
+                        el.setAttribute('aria-disabled', 'true');
+                    } else {
+                        el = document.createElement('a');
+                        el.className = 'page-link';
+                        el.href = href;
+                    }
+                    el.textContent = text;
+                    if (current) { el.setAttribute('aria-current', 'page'); }
+                    if (dataPage) { el.setAttribute('data-page', dataPage); }
+                    if (num) { el.setAttribute('data-goto', String(num)); }
+                    return el;
+                }
+                var hrefFor = function (n) { return 'news.html?tag=' + tag + '&page=' + n; };
+                pager.appendChild(makeLink(hrefFor(1), '首页', 1, page === 1, false, 'first'));
+                pager.appendChild(makeLink(hrefFor(page - 1), '上一页', 0, page === 1, false, 'prev'));
+                var nums = [];
+                if (pageCount <= 7) {
+                    for (var i = 1; i <= pageCount; i++) { nums.push(i); }
+                } else {
+                    nums.push(1);
+                    if (page > 3) { nums.push(0); }
+                    var st = Math.max(2, page - 1), en = Math.min(pageCount - 1, page + 1);
+                    for (var j = st; j <= en; j++) { nums.push(j); }
+                    if (page < pageCount - 2) { nums.push(0); }
+                    nums.push(pageCount);
+                }
+                nums.forEach(function (n) {
+                    if (n === 0) {
+                        var ell = document.createElement('span');
+                        ell.className = 'page-ellipsis';
+                        ell.setAttribute('aria-hidden', 'true');
+                        ell.textContent = '…';
+                        pager.appendChild(ell);
+                    } else if (n > 0) {
+                        pager.appendChild(makeLink(hrefFor(n), String(n), n, false, n === page, null));
+                    }
+                });
+                pager.appendChild(makeLink(hrefFor(page + 1), '下一页', 0, page === pageCount, false, 'next'));
+                pager.appendChild(makeLink(hrefFor(pageCount), '尾页', pageCount, page === pageCount, false, 'last'));
+            }
+            if (push) { writeUrl(tag, page, true); }
+        }
+
+        filter.addEventListener('click', function (e) {
+            if (!e.target || e.target.nodeType !== 1) { return; }
+            var chip = e.target.closest('.tag-btn');
+            if (!chip) { return; }
+            e.preventDefault();
+            var tag = chip.getAttribute('data-tag');
+            if (allowed.indexOf(tag) === -1) { tag = 'all'; }
+            writeUrl(tag, 1, true);
+            render(false, { tag: tag, page: 1 });
+        });
+        pager.addEventListener('click', function (e) {
+            if (!e.target || e.target.nodeType !== 1) { return; }
+            var a = e.target.closest('a.page-link');
+            if (!a) { return; }
+            e.preventDefault();
+            var n = parseInt(a.getAttribute('data-goto'), 10);
+            if (isNaN(n) || n < 1) { return; }
+            var tag = readTag();
+            writeUrl(tag, n, true);
+            render(false, { tag: tag, page: n });
+            var cur = pager.querySelector('a[aria-current="page"]');
+            if (cur) { cur.focus(); }
+        });
+        window.addEventListener('popstate', function () { render(false); });
+        render(false);
+    })();
+
+    /* ---------- 横向时间轴：箭头滚动 + 边界 + 键盘 ---------- */
+    (function () {
+        'use strict';
+        var wrap = document.querySelector('[data-tl-h]');
+        if (!wrap) { return; }
+        var viewport = wrap.querySelector('.tl-h__viewport');
+        var track = wrap.querySelector('.timeline--horizontal');
+        var items = Array.prototype.slice.call(track ? track.querySelectorAll('.timeline-item') : []);
+        var prev = wrap.querySelector('.tl-h__nav--prev');
+        var next = wrap.querySelector('.tl-h__nav--next');
+        var live = document.getElementById('tl-live');
+        if (!viewport || !track || !items.length) { return; }
+
+        var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+        function step() {
+            var w = items[0].getBoundingClientRect().width;
+            return w > 0 ? w : 200;
+        }
+        function atStart() { return viewport.scrollLeft <= 2; }
+        function atEnd() {
+            return viewport.scrollLeft >= viewport.scrollWidth - viewport.clientWidth - 2;
+        }
+        function setBtn(btn, off) {
+            if (!btn) { return; }
+            btn.disabled = off;
+            btn.classList.toggle('is-disabled', off);
+        }
+        var ticking = false;
+        function updateBtns() {
+            if (ticking) { return; }
+            ticking = true;
+            requestAnimationFrame(function () {
+                setBtn(prev, atStart());
+                setBtn(next, atEnd());
+                ticking = false;
+            });
+        }
+        function announce() {
+            if (!live) { return; }
+            var best = 0, bestD = Infinity;
+            items.forEach(function (li, i) {
+                var el = li.querySelector('.tl-card');
+                if (!el) { return; }
+                var r = el.getBoundingClientRect();
+                var vr = viewport.getBoundingClientRect();
+                var d = Math.abs((r.left + r.width / 2) - (vr.left + vr.width / 2));
+                if (d < bestD) { bestD = d; best = i; }
+            });
+            var t = items[best].querySelector('time');
+            var h = items[best].querySelector('h3');
+            live.textContent = '第 ' + (best + 1) + '/' + items.length + ' 个节点：' +
+                (t ? t.textContent : '') + ' ' + (h ? h.textContent : '');
+        }
+        function scrollByNodes(n) {
+            viewport.scrollBy({ left: n * step(), behavior: reduce ? 'auto' : 'smooth' });
+            window.setTimeout(announce, reduce ? 0 : 380);
+        }
+        if (prev) { prev.addEventListener('click', function () { scrollByNodes(-2); }); }
+        if (next) { next.addEventListener('click', function () { scrollByNodes(2); }); }
+
+        viewport.addEventListener('scroll', updateBtns, { passive: true });
+        window.addEventListener('resize', updateBtns);
+        if ('ResizeObserver' in window) {
+            new ResizeObserver(updateBtns).observe(track);
+        }
+        viewport.addEventListener('keydown', function (e) {
+            if (document.activeElement !== viewport) { return; }
+            var target = null;
+            if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                var cur = items.indexOf(document.activeElement);
+                target = items[Math.min(cur < 0 ? 0 : cur + 1, items.length - 1)];
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                var cur2 = items.indexOf(document.activeElement);
+                target = items[Math.max(cur2 < 0 ? 0 : cur2 - 1, 0)];
+            } else if (e.key === 'Home') {
+                e.preventDefault(); target = items[0];
+            } else if (e.key === 'End') {
+                e.preventDefault(); target = items[items.length - 1];
+            }
+            if (target) {
+                target.focus();
+                target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+                var t2 = target.querySelector('time'), h2 = target.querySelector('h3');
+                if (live) { live.textContent = '第 ' + (items.indexOf(target) + 1) + '/' + items.length + ' 个节点：' + (t2 ? t2.textContent : '') + ' ' + (h2 ? h2.textContent : ''); }
+            }
+        });
+        updateBtns();
+        announce();
+    })();
+})();
+</script>
 </body>
 </html>

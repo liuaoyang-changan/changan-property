@@ -3,116 +3,552 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>常安（湖北）物业 - 智慧社区领航者</title>
-    <link rel="stylesheet" href="style.css?v=1.1">
-    <style>
-    /* 手机端最高指令：强行覆盖所有外部CSS */
-    @media (max-width: 768px) {
-        .hero-section {
-            height: auto !important; /* 解除高度锁定，让内容自己撑开 */
-            min-height: 100vh !important; /* 让它至少占满一屏 */
-            padding-bottom: 40px !important; /* 底部留点空隙 */
-        }
-        .hero-content h1 {
-            font-size: 22px !important; /* 强制变小！ */
-            letter-spacing: 0px !important;
-            line-height: 1.4 !important;
-        }
-        .hero-content p {
-            font-size: 13px !important;
-            margin-bottom: 15px !important;
-        }
-        .hero-buttons {
-            flex-direction: column !important;
-            width: 80% !important;
-            gap: 15px !important;
-        }
-        .hero-buttons a {
-            width: 100% !important;
-            padding: 10px 0 !important;
-            font-size: 14px !important;
-        }
-    }
-</style>
+    <title>常安（湖北）物业 - 专业创造效益，服务提升价值</title>
+    <meta name="description" content="常安（湖北）物业：70+在管项目、1600+专业员工、100万㎡服务面积。以信托制透明公示，让每一笔收支都看得见。">
+    <link rel="icon" type="image/png" href="images/logo/logo.png">
+    <!-- 首屏大图预加载，避免轮播第一帧闪白 -->
+    <link rel="preload" as="image" href="images/banner/hero-bg.jpg">
+    <!-- JS 开关：控件默认隐藏，仅 .js 下显示 -->
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="style.css?v=4.0">
 </head>
-<body>
-    <!-- ================= 首屏大图与导航栏连体 ================= -->
-    <header class="hero-section">
-        
-        <!-- 1. 导航栏放在大图里面 -->
-        <nav class="navbar">
-            <div class="logo">
-                <img src="images/logo/logo.png" alt="常安物业">
-                <span>常安（湖北）物业</span>
+<body class="page-home" data-page="home">
+
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <main id="main" tabindex="-1">
+
+    <!-- ==================== 1. 首屏轮播（同一张实景图，三种裁切） ==================== -->
+    <div id="top" class="hero-carousel" aria-label="常安物业首页宣传轮播">
+
+        <!-- 全站统一导航：首页顶态透明，滚动 >80px 由 JS 加 .is-solid -->
+        <nav class="site-nav site-nav--home" aria-label="主导航">
+            <div class="site-nav-inner">
+                <a class="nav-brand" href="index.html"><img src="images/logo/logo.png" alt="常安（湖北）物业" width="40" height="40"><span>常安（湖北）物业</span></a>
+                <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav-drawer">☰</button>
+                <ul class="nav-links">
+                    <li><a class="nav-link is-active" href="index.html" aria-current="page">首页</a></li>
+                    <li><a class="nav-link" href="about.html">关于常安</a></li>
+                    <li><a class="nav-link" href="projects.html">标杆项目</a></li>
+                    <li><a class="nav-link" href="trust.html">信托公开</a></li>
+                    <li><a class="nav-link" href="news.html">公司动态</a></li>
+                    <li><a class="nav-link nav-cta" href="contact.html">联系我们</a></li>
+                </ul>
             </div>
-            <ul class="nav-links">
-                <li><a href="index.html">首页</a></li>
-                <li><a href="trust.html" class="highlight">信托公开</a></li>
-                <li><a href="news.html">公司动态</a></li>
-                <li><a href="#contact">联系我们</a></li>
-            </ul>
         </nav>
 
-        <!-- 2. 文字内容放在导航栏下方 -->
-        <div class="hero-content">
-            <h1>以信托制为核心，重塑社区信任</h1>
-            <p>常安（湖北）物业，每一笔收支都清晰可见，做您身边的透明管家。</p>
-            <div class="hero-buttons">
-                <a href="trust.html" class="btn-gold">查看信托账本</a>
-                <a href="news.html" class="btn-outline">了解最新动态</a>
-            </div>
+        <div class="nav-drawer" id="nav-drawer" hidden>
+            <button class="nav-drawer-close" type="button" aria-label="关闭导航菜单">✕</button>
+            <ul class="nav-links">
+                <li><a class="nav-link is-active" href="index.html" aria-current="page">首页</a></li>
+                <li><a class="nav-link" href="about.html">关于常安</a></li>
+                <li><a class="nav-link" href="projects.html">标杆项目</a></li>
+                <li><a class="nav-link" href="trust.html">信托公开</a></li>
+                <li><a class="nav-link" href="news.html">公司动态</a></li>
+                <li><a class="nav-link nav-cta" href="contact.html">联系我们</a></li>
+            </ul>
         </div>
 
-    </header>
-    <!-- 下面接着是你原来的 <section id="services"> 等等... -->
+        <!-- 第 1 帧：业主最关心的钱去哪了 -->
+        <section class="hero-slide is-active" data-scene="1">
+            <div class="hero-inner">
+                <p class="hero-eyebrow">常安（湖北）物业 · 信托制透明物业</p>
+                <h1 class="hero-title">交了物业费，钱花在哪？<br><em>常安摊开给你看</em></h1>
+                <p class="hero-lead">收入逐笔公开、支出凭证可查、在线提出质询。信托制物业，让每一笔物业费都看得见。</p>
+                <div class="hero-actions">
+                    <a href="trust.html#intro" class="btn-gold">看懂信托制 <span aria-hidden="true">→</span></a>
+                    <a href="projects.html" class="btn-ghost">看看我们的项目</a>
+                </div>
+            </div>
+        </section>
 
-    <!-- 核心服务区（5个卡片一个不少） -->
-    <section id="services" class="section services">
-        <h2>我们的服务</h2>
-        <div class="service-cards">
-           <div class="card">
-                <h3>🛡️ 安保服务</h3>
-                <img src="images/team/ba1.jpg" alt="安保">
-                <p>24小时门岗巡逻<br>守护小区安全</p>
+        <!-- 第 2 帧：信托公示 -->
+        <section class="hero-slide" data-scene="2" aria-hidden="true">
+            <div class="hero-inner">
+                <p class="hero-eyebrow">信托制 · 透明公示</p>
+                <h1 class="hero-title">每一笔收支<br><em>您都看得见</em></h1>
+                <p class="hero-lead">物业费归全体业主，逐笔公开、凭证可查，小程序质询有据可查。</p>
+                <div class="hero-actions">
+                    <a href="trust.html#compare" class="btn-gold">传统 vs 信托 <span aria-hidden="true">→</span></a>
+                    <a href="projects.html#gallery" class="btn-ghost">看服务实景</a>
+                </div>
             </div>
-            <div class="card">
-                <h3>💬 客户服务</h3>
-                <img src="images/team/kf1.jpg" alt="客服">
-                <p>耐心倾听诉求<br>做您身边贴心细致的管家</p>
+        </section>
+
+        <!-- 第 3 帧：规模实力 -->
+        <section class="hero-slide" data-scene="3" aria-hidden="true">
+            <div class="hero-inner">
+                <p class="hero-eyebrow">扎根武汉 · 服务万家</p>
+                <h1 class="hero-title">70+ 在管项目<br><em>1600+ 专业员工</em></h1>
+                <p class="hero-lead">以规模实力与专业服务，守护每一个社区的日常。</p>
+                <div class="hero-actions">
+                    <a href="news.html" class="btn-gold">了解最新动态 <span aria-hidden="true">→</span></a>
+                    <a href="projects.html#gallery" class="btn-ghost">看看服务现场</a>
+                </div>
             </div>
-            <div class="card">
-                <h3>🧹 保洁绿化</h3>
-                <img src="images/team/bj1.jpg" alt="保洁">
-                <p>维护环境卫生<br>打造美丽家园</p>
+        </section>
+
+        <!-- 轮播控件 -->
+        <button class="hero-arrow hero-arrow--prev" type="button" aria-label="上一张">‹</button>
+        <button class="hero-arrow hero-arrow--next" type="button" aria-label="下一张">›</button>
+        <div class="hero-dots" role="tablist" aria-label="轮播切换">
+            <button class="hero-dot is-active" type="button" role="tab" aria-label="第 1 张：业主最关心的问题" aria-current="true"></button>
+            <button class="hero-dot" type="button" role="tab" aria-label="第 2 张：信托公示"></button>
+            <button class="hero-dot" type="button" role="tab" aria-label="第 3 张：规模实力"></button>
+        </div>
+        <a class="hero-scroll" href="#stats" aria-label="向下滚动查看数据">SCROLL DOWN <span aria-hidden="true">↓</span></a>
+
+    </div>
+
+    <!-- ==================== 2. 数据看板 ==================== -->
+    <section id="stats" class="stats-section" aria-labelledby="stats-title">
+        <h2 id="stats-title" class="sr-only">公司实力数据</h2>
+        <div class="stats-inner">
+            <div class="stat-item">
+                <div class="stat-num" data-count="70" data-suffix="+">70+</div>
+                <div class="stat-label">在管项目</div>
+                <p>覆盖住宅、商业与公共服务</p>
             </div>
-            <div class="card">
-                <h3>🔧 工程维修</h3>
-                <img src="images/team/gc1.jpg" alt="工程">
-                <p>及时响应报修<br>保障设施正常运行</p>
+            <div class="stat-item">
+                <div class="stat-num" data-count="1600" data-suffix="+">1600+</div>
+                <div class="stat-label">专业员工</div>
+                <p>安保、保洁、绿化、工程全链条</p>
             </div>
-            <div class="card">
-                <h3>🌳 绿化养护</h3>
-                <img src="images/team/lh1.jpg" alt="绿化">
-                <p>精心修剪花木<br>营造四季常青的宜居环境</p>
+            <div class="stat-item">
+                <div class="stat-num" data-count="100" data-suffix="万㎡">100万㎡</div>
+                <div class="stat-label">服务面积</div>
+                <p>精细化管理每一平方米</p>
             </div>
         </div>
     </section>
 
-    <!-- 底部信息 -->
-    <footer id="contact" class="footer">
-        <div class="footer-top">
-            <div class="footer-mini-info">
-                <h3>家有物业，一键直达</h3>
-                <p>小区信息公开、物业缴费、报修投诉，请微信搜索小程序：<strong>【家有物业】</strong></p>
+    <!-- ==================== 3. 信托公示快捷入口 ==================== -->
+    <section id="intro" class="section trust-feature" aria-labelledby="trust-feature-title">
+        <div class="trust-feature-inner">
+
+            <div class="tf-copy">
+                <span class="tf-kicker">信托制 · 透明公示</span>
+                <h2 id="trust-feature-title">每一笔收支<br>您都看得见</h2>
+                <p class="tf-lead">物业费归全体业主所有，物业只收取约定酬金，结余全部用于小区改善。</p>
+                <ul class="tf-points">
+                    <li>收入逐笔公开</li>
+                    <li>支出凭证可查</li>
+                    <li>在线提出质询</li>
+                </ul>
+                <a href="trust.html#intro" class="btn-gold btn-lg">进入信托公示 <span aria-hidden="true">→</span></a>
             </div>
-            <div class="footer-mini-img">
-                <img src="images/mini-program/qrcode.jpg" alt="小程序码">
+
+            <!-- 账本示意卡：纯 HTML/CSS，不额外加载图片 -->
+            <div class="tf-visual" aria-hidden="true">
+                <div class="tf-card">
+                    <div class="tf-card-head">
+                        <span>📒 本月信托账目</span>
+                        <span class="tf-badge">逐笔公示</span>
+                    </div>
+                    <div class="tf-card-row"><span>本月收入</span><strong class="tf-in">¥ 128,600.00</strong></div>
+                    <div class="tf-card-row"><span>本月支出</span><strong class="tf-out">¥ 96,340.00</strong></div>
+                    <div class="tf-card-row"><span>本期结余</span><strong>¥ 32,260.00</strong></div>
+                    <div class="tf-card-divider"></div>
+                    <div class="tf-card-flow">
+                        <span class="tf-dot"></span>
+                        <div><b>公共区域路灯电费</b><small>2026-10-08 · 凭证可展开查看</small></div>
+                        <span class="tf-out">- ¥ 1,280.00</span>
+                    </div>
+                    <div class="tf-card-flow">
+                        <span class="tf-dot"></span>
+                        <div><b>车位租赁收益</b><small>2026-10-05 · 凭证可展开查看</small></div>
+                        <span class="tf-in">+ ¥ 8,400.00</span>
+                    </div>
+                    <div class="tf-card-note">界面示意 · 金额为演示数据，实际以信托公示页为准</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== 4. 四项核心业务 ==================== -->
+    <!-- 保留 #service-security / #service-clean / #service-repair 供新闻页菜单跳转 -->
+    <section id="services" class="section" aria-labelledby="services-title">
+        <h2 id="services-title">核心业务</h2>
+        <p class="section-sub">四大专业板块，守护社区的每一天</p>
+
+        <div class="biz-grid">
+            <article class="biz-card" id="service-security">
+                <div class="biz-media">
+                    <img src="images/team/ba1.jpg" alt="安保人员执勤" loading="lazy" width="1280" height="1707">
+                </div>
+                <div class="biz-body">
+                    <span class="biz-index">01</span>
+                    <h3>安保服务</h3>
+                    <p>24 小时门岗值守与园区巡逻，人防技防结合，守护社区安全防线。</p>
+                </div>
+            </article>
+
+            <article class="biz-card" id="service-clean">
+                <div class="biz-media">
+                    <img src="images/team/bj1.jpg" alt="保洁人员作业" loading="lazy" width="1220" height="686">
+                </div>
+                <div class="biz-body">
+                    <span class="biz-index">02</span>
+                    <h3>保洁服务</h3>
+                    <p>标准化作业流程，公共区域每日清洁，营造整洁有序的居住环境。</p>
+                </div>
+            </article>
+
+            <article class="biz-card" id="service-green">
+                <div class="biz-media">
+                    <img src="images/team/lh1.jpg" alt="绿化养护作业" loading="lazy" width="2275" height="1279">
+                </div>
+                <div class="biz-body">
+                    <span class="biz-index">03</span>
+                    <h3>绿化养护</h3>
+                    <p>专业园艺团队四季养护，修剪造型与病虫害防治，让园区常绿常新。</p>
+                </div>
+            </article>
+
+            <article class="biz-card" id="service-repair">
+                <div class="biz-media">
+                    <img src="images/team/gc1.jpg" alt="工程维修作业" loading="lazy" width="1279" height="1706">
+                </div>
+                <div class="biz-body">
+                    <span class="biz-index">04</span>
+                    <h3>工程维修</h3>
+                    <p>快速响应报修，电梯、消防、供水供电设施定期维保，保障运转如常。</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== 5. 标杆项目预览 ==================== -->
+    <section id="projects" class="section" aria-labelledby="home-projects-title">
+        <h2 id="home-projects-title">标杆项目预览</h2>
+        <p class="section-sub">70+ 在管项目中的部分代表</p>
+
+        <div class="project-grid">
+            <article class="project-card">
+                <div class="project-cover">
+                    <img src="images/news/news1.jpg" alt="中森华国际城项目实景示意" loading="lazy">
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">标杆项目</span>
+                    <h3>中森华国际城</h3>
+                    <p>住宅 · 武汉 · 信托制试点样板</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-cover">
+                    <img src="images/news/news2.jpg" alt="颐翠苑二期项目实景示意" loading="lazy">
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">服务示范</span>
+                    <h3>颐翠苑二期</h3>
+                    <p>住宅 · 汉阳 · 秩序与保洁示范</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-cover">
+                    <img src="images/news/news3.jpg" alt="商业综合体项目实景示意" loading="lazy">
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">工程标杆</span>
+                    <h3>城市商业综合体</h3>
+                    <p>商业 · 武汉 · 工程维保重点项目</p>
+                </div>
+            </article>
+        </div>
+
+        <a href="projects.html#projects" class="btn-outline section-more">查看全部 70+ 项目 →</a>
+    </section>
+
+    <!-- ==================== 6. 最新 3 条公司动态 ==================== -->
+    <!-- 后续新闻中心改为 JSON 渲染时，这里同步改为读取同一数据源即可 -->
+    <section class="section latest-section" aria-labelledby="latest-title">
+        <h2 id="latest-title">最新动态</h2>
+        <p class="section-sub">来自项目一线的真实记录</p>
+
+        <div class="latest-grid">
+            <a class="latest-card" href="news-detail.html?id=1">
+                <div class="latest-media">
+                    <img src="images/news/news1.jpg" alt="官网前端框架搭建完成" loading="lazy" width="846" height="407">
+                </div>
+                <div class="latest-body">
+                    <div class="latest-meta"><span class="tag">公司快讯</span><time datetime="2026-10-12">2026-10-12</time></div>
+                    <h3>官网前端框架正式搭建完成</h3>
+                    <p>从零开始，由基层员工自主开发，品牌宣传迈入数字化新台阶……</p>
+                </div>
+            </a>
+
+            <a class="latest-card" href="news-detail.html?id=3">
+                <div class="latest-media">
+                    <img src="images/news/news3.jpg" alt="工程部电工技能培训" loading="lazy" width="1920" height="1080">
+                </div>
+                <div class="latest-body">
+                    <div class="latest-meta"><span class="tag">培训学习</span><time datetime="2026-10-08">2026-10-08</time></div>
+                    <h3>王坤组织工程部开展电工技能培训</h3>
+                    <p>针对基层员工提升电路维护与故障排查能力，把安全落到细节……</p>
+                </div>
+            </a>
+
+            <a class="latest-card" href="news-detail.html?id=2">
+                <div class="latest-media">
+                    <img src="images/news/news2.jpg" alt="节后安全大检查" loading="lazy" width="1705" height="959">
+                </div>
+                <div class="latest-body">
+                    <div class="latest-meta"><span class="tag">项目动态</span><time datetime="2026-09-18">2026-09-18</time></div>
+                    <h3>中森华国际城开展节后安全大检查</h3>
+                    <p>工程部与保安队联合行动，逐一排查道闸、消防等设施……</p>
+                </div>
+            </a>
+        </div>
+
+        <a href="news.html" class="btn-outline section-more">查看全部动态 →</a>
+    </section>
+
+    <!-- ==================== 7. 快捷入口（4 项） ==================== -->
+    <nav class="explore-strip" aria-label="快捷入口">
+        <a href="trust.html#miniapp"><strong>查账本</strong><span>小程序在线查账 →</span></a>
+        <a href="trust.html#faq"><strong>怎么质询</strong><span>常见问题里找答案 →</span></a>
+        <a href="tel:15377644720"><strong>服务热线</strong><span>15377644720 →</span></a>
+        <a href="images/mini-program/qrcode.jpg" class="qr-trigger"><strong>小程序码</strong><span>家有物业 · 扫码打开 →</span></a>
+    </nav>
+
+    </main>
+
+    <!-- ==================== 8. 页脚（全站统一 4 列） ==================== -->
+    <footer class="footer site-footer">
+        <div class="site-footer-main">
+            <div class="footer-col footer-brand">
+                <img src="images/logo/logo.png" alt="常安（湖北）物业" width="48" height="48">
+                <p>信托制物业，让每一笔物业费都看得见</p>
+                <p>热线 <a href="tel:15377644720">15377644720</a></p>
+                <p>地址 湖北省武汉市汉阳区鹦鹉街道鹦鹉大道154号颐翠苑二期1栋108</p>
+                <p><a href="mailto:493984987@qq.com">493984987@qq.com</a></p>
+            </div>
+            <div class="footer-col">
+                <h2>快速导航</h2>
+                <a href="index.html">首页</a>
+                <a href="about.html">关于常安</a>
+                <a href="projects.html">标杆项目</a>
+                <a href="trust.html">信托公开</a>
+                <a href="news.html">公司动态</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+            <div class="footer-col">
+                <h2>业主关注</h2>
+                <a href="trust.html#intro">什么是信托制</a>
+                <a href="trust.html#faq">常见问题</a>
+                <a href="projects.html#projects">标杆项目</a>
+                <a href="projects.html#gallery">服务实景</a>
+            </div>
+            <div class="footer-col">
+                <h2>找我们</h2>
+                <a href="images/mini-program/qrcode.jpg" class="qr-trigger"><img src="images/mini-program/qrcode.jpg" alt="家有物业小程序码，可用微信扫一扫" width="120" height="112"></a>
+                <p>微信小程序：家有物业 · 扫码查账</p>
+                <a href="mailto:493984987@qq.com?subject=官网反馈">反馈建议</a>
+                <a class="to-top" href="#top">回到顶部 ↑</a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>服务热线：15377644720 | 办公地址：湖北省武汉市汉阳区鹦鹉街道鹦鹉大道154号颐翠苑二期1栋108</p>
-            <p class="copyright">© 2026 常安（湖北）物业 版权所有</p>
-        </div>
+        <div class="footer-bottom"><p>© 2026 常安（湖北）物业服务有限公司</p></div>
     </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        /* ---------- 首屏轮播：自动播放 + 指示点 + 箭头，悬停暂停 ---------- */
+        var box = document.querySelector('.hero-carousel');
+        var slides = Array.prototype.slice.call(document.querySelectorAll('.hero-slide'));
+        var dots = Array.prototype.slice.call(document.querySelectorAll('.hero-dot'));
+
+        if (box && slides.length) {
+            var cur = 0;
+            var timer = null;
+
+            function show(n) {
+                cur = (n + slides.length) % slides.length;
+                slides.forEach(function (el, i) {
+                    var on = i === cur;
+                    el.classList.toggle('is-active', on);
+                    el.setAttribute('aria-hidden', on ? 'false' : 'true');
+                    el.inert = !on;   // 隐藏帧里的按钮不参与 Tab 顺序
+                });
+                dots.forEach(function (d, i) {
+                    var on = i === cur;
+                    d.classList.toggle('is-active', on);
+                    if (on) { d.setAttribute('aria-current', 'true'); }
+                    else { d.removeAttribute('aria-current'); }
+                });
+            }
+
+            function play() {
+                if (reduce) { return; }
+                stop();
+                timer = window.setInterval(function () { show(cur + 1); }, 6000);
+            }
+
+            function stop() {
+                if (timer) { window.clearInterval(timer); timer = null; }
+            }
+
+            dots.forEach(function (d, i) {
+                d.addEventListener('click', function () { show(i); play(); });
+            });
+
+            var prev = box.querySelector('.hero-arrow--prev');
+            var next = box.querySelector('.hero-arrow--next');
+            if (prev) { prev.addEventListener('click', function () { show(cur - 1); play(); }); }
+            if (next) { next.addEventListener('click', function () { show(cur + 1); play(); }); }
+
+            box.addEventListener('mouseenter', stop);
+            box.addEventListener('mouseleave', play);
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) { stop(); } else { play(); }
+            });
+
+            show(0);
+            play();
+        }
+
+        /* ---------- 数字看板：滚到视野内才开始计数 ---------- */
+        var nums = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+
+        function fill(el) {
+            var target = parseFloat(el.getAttribute('data-count')) || 0;
+            var suffix = el.getAttribute('data-suffix') || '';
+            if (reduce) { el.textContent = target + suffix; return; }
+            var start = performance.now();
+            var duration = 1400;
+            function tick(now) {
+                var p = Math.min((now - start) / duration, 1);
+                var eased = 1 - Math.pow(1 - p, 3);
+                el.textContent = Math.floor(target * eased) + suffix;
+                if (p < 1) { requestAnimationFrame(tick); }
+            }
+            requestAnimationFrame(tick);
+        }
+
+        if (nums.length && 'IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (!e.isIntersecting) { return; }
+                    fill(e.target);
+                    io.unobserve(e.target);
+                });
+            }, { threshold: 0.4 });
+            nums.forEach(function (n) { io.observe(n); });
+        } else {
+            nums.forEach(fill);
+        }
+
+        /* ---------- 首页导航：滚动 >80px 由透明变实心 ---------- */
+        var homeNav = document.querySelector('.site-nav--home');
+
+        function onScroll() {
+            var solid = window.scrollY > 80;
+            document.body.classList.toggle('scrolled', solid);   /* 兼容旧样式 */
+            if (homeNav) { homeNav.classList.toggle('is-solid', solid); }
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        /* ---------- 抽屉导航（全站统一契约） ---------- */
+        (function () {
+            'use strict';
+            var toggle = document.querySelector('.nav-toggle');
+            var drawer = document.getElementById('nav-drawer');
+            if (!toggle || !drawer) { return; }
+
+            var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+            var desktop = window.matchMedia('(min-width: 900px)');
+            var lastFocus = null, settled = false, rafId = null, downPoint = null;
+
+            function focusables() {
+                return Array.prototype.slice.call(drawer.querySelectorAll('a[href], button:not([disabled])'));
+            }
+            function setDrawer(open) {
+                if (open) {
+                    if (!drawer.hidden) { return; }
+                    lastFocus = document.activeElement;
+                    drawer.hidden = false;
+                    drawer.style.display = '';
+                    document.body.classList.add('is-open');
+                    toggle.setAttribute('aria-expanded', 'true');
+                    toggle.setAttribute('aria-label', '关闭导航菜单');
+                    if (reduce) { drawer.classList.add('is-open'); }
+                    else {
+                        if (rafId) { cancelAnimationFrame(rafId); }
+                        rafId = requestAnimationFrame(function () { drawer.classList.add('is-open'); });
+                    }
+                    var cb = drawer.querySelector('.nav-drawer-close');
+                    if (cb) { cb.focus(); } else { var f = focusables()[0]; if (f) { f.focus(); } }
+                } else {
+                    if (drawer.hidden) { return; }
+                    drawer.classList.remove('is-open');
+                    document.body.classList.remove('is-open');
+                    toggle.setAttribute('aria-expanded', 'false');
+                    toggle.setAttribute('aria-label', '打开导航菜单');
+                    settled = false;
+                    var finish = function () {
+                        if (settled) { return; }
+                        settled = true;
+                        drawer.removeEventListener('transitionend', onEnd);
+                        drawer.hidden = true;
+                        drawer.style.display = 'none';
+                        if (lastFocus && typeof lastFocus.focus === 'function') { lastFocus.focus(); }
+                        lastFocus = null;
+                    };
+                    var onEnd = function (e) {
+                        if (e.target === drawer && e.propertyName === 'transform') { finish(); }
+                    };
+                    if (reduce) { finish(); }
+                    else {
+                        drawer.addEventListener('transitionend', onEnd);
+                        window.setTimeout(finish, 360);
+                    }
+                }
+            }
+            toggle.addEventListener('click', function () { setDrawer(drawer.hidden); });
+            var closeBtn = drawer.querySelector('.nav-drawer-close');
+            if (closeBtn) { closeBtn.addEventListener('click', function () { setDrawer(false); }); }
+            drawer.addEventListener('click', function (e) {
+                if (e.target && e.target.nodeType === 1 && e.target.closest('a[href]')) { setDrawer(false); }
+            });
+            document.addEventListener('pointerdown', function (e) {
+                if (drawer.hidden || !e.target || e.target.nodeType !== 1) { downPoint = null; return; }
+                downPoint = { x: e.clientX, y: e.clientY, inside: !!e.target.closest('.nav-drawer, .nav-toggle') };
+            });
+            document.addEventListener('pointerup', function (e) {
+                if (drawer.hidden || !downPoint || downPoint.inside || !e.target || e.target.nodeType !== 1) {
+                    downPoint = null; return;
+                }
+                var dx = Math.abs(e.clientX - downPoint.x), dy = Math.abs(e.clientY - downPoint.y);
+                if (dx < 12 && dy < 12 &&
+                    (e.target === document.body || e.target === document.documentElement || e.target.closest('[data-nav-close]'))) {
+                    setDrawer(false);
+                }
+                downPoint = null;
+            });
+            document.addEventListener('keydown', function (e) {
+                if (drawer.hidden) { return; }
+                if (e.key === 'Escape') { setDrawer(false); return; }
+                if (e.key !== 'Tab') { return; }
+                var list = focusables();
+                if (!list.length) { return; }
+                var first = list[0], last = list[list.length - 1], active = document.activeElement;
+                if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+                else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+                else if (list.indexOf(active) === -1) { e.preventDefault(); first.focus(); }
+            });
+            function onBreakpoint(e) { if (e.matches && !drawer.hidden) { setDrawer(false); } }
+            if (desktop.addEventListener) { desktop.addEventListener('change', onBreakpoint); }
+            else if (desktop.addListener) { desktop.addListener(onBreakpoint); }
+        })();
+    })();
+    </script>
+
 </body>
 </html>
